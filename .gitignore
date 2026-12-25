@@ -1,0 +1,5 @@
+*.apk
+*.json
+*.keystore
+*.jks
+.DS_Store
